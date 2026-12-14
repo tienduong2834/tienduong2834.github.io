@@ -128,17 +128,39 @@ const GALLERIES = {
     ["work/p10", 760, 389, "Trải nghiệm thương hiệu"],
     ["work/p12", 717, 900, "Tái định vị thương hiệu"],
   ]],
-  "g-anh": [[
+  "le-hoi": [[
     ["work/palanquin", 665, 1000, "Đoàn người áo đỏ khiêng kiệu trong lễ hội"],
     ["work/mask", 1009, 1000, "Người đeo mặt nạ vàng giơ quạt giấy"],
     ["work/drummer", 658, 1000, "Người đàn ông khăn xếp đứng dưới cờ hội"],
-    ["work/market", 1500, 987, "Những người bán hoa ngồi nghỉ ở chợ Đông Ba"],
+    ["work/f1", 654, 986, "Hai người đàn ông khoác vai nhau trong đêm hội"],
   ], [
-    ["work/reader", 536, 812, "Ông cụ đọc sách trong cửa hàng tối"],
-    ["work/stage", 848, 552, "Hàng nghệ nhân quan họ dưới ánh đèn đêm"],
+    ["work/f2", 910, 606, "Đoàn rước kiệu đỏ đi giữa hai hàng cờ"],
     ["work/elder", 640, 969, "Cụ ông áo mũ đỏ thêu vàng trong lễ rước"],
+    ["work/f3", 664, 1000, "Các cụ áo tế xanh làm lễ trong sân đình"],
+  ], [
+    ["work/stage", 848, 552, "Hàng nghệ nhân quan họ dưới ánh đèn đêm"],
+    ["work/f4", 614, 930, "Nhóm trai kiệu áo đỏ nghỉ chân trên bậc đá"],
+    ["work/f5", 1000, 664, "Bàn cờ tướng trên nền vải đỏ"],
+  ]],
+  "doi-thuong": [[
+    ["work/reader", 536, 812, "Ông cụ đọc sách trong cửa hàng tối"],
     ["work/lotus", 562, 849, "Sen hồng trước hàng áo dài"],
+    ["work/l1", 590, 894, "Ông cụ áo lính xanh ngồi quán vỉa hè"],
+    ["work/l2", 590, 890, "Ván cờ tướng trong ngõ, nhìn từ trên cao"],
+  ], [
+    ["work/l3", 574, 862, "Cẩm tú cầu hồng và xanh trước tiệm hoa"],
+    ["work/l4", 806, 530, "Ấm chén gốm men nâu trên kệ"],
+    ["work/l5", 514, 778, "Dòng xe dưới hàng cây lá vàng"],
+    ["work/l6", 574, 870, "Cành đào nở hoa"],
+  ]],
+  hue: [[
+    ["work/market", 1500, 987, "Những người bán hoa ngồi nghỉ ở chợ Đông Ba"],
+    ["work/h1", 677, 1000, "Lầu ngói đỏ trên bậc đá giữa vườn cây"],
+    ["work/h2", 1000, 660, "Tượng đá quan hầu, ngựa và voi trong sân lăng"],
+  ], [
     ["work/hue", 1390, 917, "Nắng xiên qua hàng cây ở Huế"],
+    ["work/h3", 662, 1000, "Cổng cổ dưới tán cây"],
+    ["work/h4", 1000, 664, "Hai người mặc áo dài đi dạo bên hồ"],
   ]],
   "g-tranh": [[
     ["work/art-1", 744, 1000, "Tranh minh hoạ: vị phán quan ngồi bàn, hai vị đội mũ cao đứng sau"],
